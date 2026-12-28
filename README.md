@@ -1,6 +1,6 @@
 # Web3 by Example
 
-[web3byexample.com](https://web3byexample.com)
+[web3byexample.vercel.app](https://web3byexample.vercel.app)
 
 Web3 by Example is a hands-on introduction to web3 development using annotated example programs.
 

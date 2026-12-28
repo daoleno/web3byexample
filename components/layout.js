@@ -26,7 +26,7 @@ export default function Layout({ children }) {
         {/* Open Graph */}
         <meta property="og:title" content="Web3 by Example" />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://web3byexample.com" />
+        <meta property="og:url" content="https://web3byexample.vercel.app" />
         <meta
           property="og:description"
           content="A hands-on introduction to web3 development using annotated example programs."
